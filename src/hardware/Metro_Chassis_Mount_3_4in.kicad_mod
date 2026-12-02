@@ -1,0 +1,30 @@
+(footprint "Metro_Chassis_Mount_3_4in"
+  (version 20240108)
+  (generator "kicad_pcb_editor")
+  (layer "F.Cu")
+  (descr "King County Metro Custom 1/4in Aluminum Charger Backplate with 2x 3/4in Bolt Ears (212mm pitch)")
+  (attr mechanical)
+  (fp_text reference "H1" (at 0 -63) (layer "F.SilkS")
+    (effects (font (size 1.5 1.5) (thickness 0.2)))
+  )
+  (fp_text value "METRO_AL_BACKPLATE_3_4IN" (at 0 63) (layer "F.Fab")
+    (effects (font (size 1.5 1.5) (thickness 0.2)))
+  )
+
+  ;; Main Enclosure Outline (165mm x 115mm)
+  (fp_rect (start -82.5 -57.5) (end 82.5 57.5) (stroke (width 0.2) (type solid)) (fill none) (layer "Dwgs.User"))
+
+  ;; PCB Standoff Holes (M3 Plated on 140mm x 90mm pitch)
+  (pad "1" thru_hole circle (at -70 -45) (size 6.0 6.0) (drill 3.2) (layers "*.Cu" "*.Mask"))
+  (pad "2" thru_hole circle (at 70 -45) (size 6.0 6.0) (drill 3.2) (layers "*.Cu" "*.Mask"))
+  (pad "3" thru_hole circle (at -70 45) (size 6.0 6.0) (drill 3.2) (layers "*.Cu" "*.Mask"))
+  (pad "4" thru_hole circle (at 70 45) (size 6.0 6.0) (drill 3.2) (layers "*.Cu" "*.Mask"))
+
+  ;; 2x 3/4" Transit Bolt Clearance Holes (20.64mm drill on 212mm centerline pitch)
+  (pad "" np_thru_hole circle (at -106 0) (size 38.0 38.0) (drill 20.64) (layers "*.Cu" "*.Mask"))
+  (pad "" np_thru_hole circle (at 106 0) (size 38.0 38.0) (drill 20.64) (layers "*.Cu" "*.Mask"))
+
+  ;; Washer & 1-1/8" Socket Clearance Courtyards (42mm diameter)
+  (fp_circle (center -106 0) (end -85 0) (stroke (width 0.15) (type dash)) (fill none) (layer "F.CrtYd"))
+  (fp_circle (center 106 0) (end 127 0) (stroke (width 0.15) (type dash)) (fill none) (layer "F.CrtYd"))
+)
